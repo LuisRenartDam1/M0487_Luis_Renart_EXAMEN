@@ -38,7 +38,7 @@ session_start();
                 <li><a href="login.php">Perfil</a></li>
             <?php else: ?>
                 <li><a href="login.php">Iniciar Sesión</a></li>
-                <li><a href="register.php">Registrarse</a></li>
+                <li><a href="registerAdmin.php">Registrarse</a></li>
             <?php endif; ?>
         </ul>
         <!-- ------------------------------------------------------------------ MAIN MENU --------------------------------------------------------------------------------->
